@@ -1,38 +1,119 @@
-.App {
+.header{
+  background: #2980b9;
+  color: white;
   text-align: center;
+  font-weight: bold;
+  padding: 15px 0px;
+  font-size: 21px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.input{
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  margin-top: 15px;
+}
+
+
+.box{
+  display: flex;
+}
+
+.details{
+  color: black;
+  text-align: center;
+  font-weight: bold;
+  padding: 8px;
+  font-size: 15px;
+  width: 70%;
+  margin: auto;
+  display: flex;
+  background: orangered;
+  color: white;
+  justify-content: center;
+}
+
+
+.user,.contact{
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  margin-right: 20px;
+  
+}
+
+.user{
+  width: 45%;
+}
+
+.contact{
+  width: 45%;
+}
+
+.cart{
+  margin: auto;
+  margin-top: 20px;
+  width: 70%;
+  font-weight: bold;
+  font-size: 15px;
+  padding: 8px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.profile{
+  height: 50px;
+  width: 50px;
+}
+
+.icon{
+   margin-left: 20px;
+}
+
+
+.title{
+  display: flex;
+  width: 70%;
+  margin: auto;
+  margin-top: 15px;
+  justify-content: space-between;
+  padding: 8px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.title h1{
+  font-size: 15px;
+}
+
+.avtaar{
+  height: "70px";
+   width: "70px";
+}
+
+.removebtn{
+  background: red;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.udetails{
+  background: white;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@media screen and (min-width: 280px) and (max-width: 768px) {
+  .cart{
+  margin: auto;
+  margin-top: 20px;
+  width: 68%;
+  font-weight: bold;
+  font-size: 15px;
+  padding: 5px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  color: white;
+  display: flex;
+}
 }
